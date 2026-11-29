@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.9972,
+  "per_class_f1": {
+    "normal": 0.9930417495029821,
+    "port_scan": 1.0,
+    "dos_syn_flood": 1.0,
+    "brute_force": 0.9929577464788732,
+    "exfiltration": 1.0
+  },
+  "isolation_forest": {
+    "attack_detection": 0.896,
+    "false_positive_rate": 0.009
+  },
+  "feature_importance": {
+    "duration": 0.044312607472786196,
+    "src_bytes": 0.15764176315826992,
+    "dst_bytes": 0.04119890502585327,
+    "packets": 0.07083089654862282,
+    "avg_pkt_size": 0.022954601220623636,
+    "syn_ratio": 0.09578483286346767,
+    "unique_dst_ports": 0.17051564535183047,
+    "conn_rate": 0.19546313481096367,
+    "auth_attempts": 0.16694489309850036,
+    "dst_port": 0.03435272044908194
+  }
+}
